@@ -36,8 +36,8 @@
 ### Output:
 ![3D Bench Model](bench_re.png)
 
-### Name:
-### Register Number:
+### Name:KRITHIKA V
+### Register Number:212225040194
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
